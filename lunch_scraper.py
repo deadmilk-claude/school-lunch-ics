@@ -185,8 +185,6 @@ def build_ics(store: dict, cfg: dict) -> str:
             by_cat.setdefault(i["category"], []).append(i["name"])
         cats = sorted(by_cat, key=lambda c: (CATEGORY_ORDER.index(c) if c in CATEGORY_ORDER else 99, c))
         desc = "\n\n".join(f"{c}:\n" + "\n".join(f"• {n}" for n in dict.fromkeys(by_cat[c])) for c in cats)
-        if cfg.get("url"):
-            desc += f"\n\nFull menu: {cfg['url']}"
 
         stamp = hashlib.sha1((summary + desc).encode()).hexdigest()[:8]
         lines += [
