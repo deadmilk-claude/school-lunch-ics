@@ -1,0 +1,13 @@
+{
+  "url": "https://www.fdmealplanner.com/pages/calendar/?tenantId=3&accountId=705&locationId=2762&mealPeriodId=2",
+  "menu_match": "Grade range K-4",
+  "months": 2,
+  "calendar_name": "Independence Elementary Lunch",
+  "timezone": "America/Chicago",
+  "title_prefix": "Lunch: ",
+  "hide_categories": ["Condiment"],
+  "keep_days": 120,
+  "uid_namespace": "keller-independence-k4",
+  "data_file": "data/menus.json",
+  "output": "docs/lunch.ics"
+}

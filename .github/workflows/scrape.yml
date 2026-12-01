@@ -1,0 +1,47 @@
+name: Update lunch calendar
+
+on:
+  schedule:
+    # Daily at 10:17 UTC (~4-5am Central). Menus change rarely, but this catches
+    # edits quickly; it only commits when the menu actually changed.
+    - cron: "17 10 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lunch-calendar
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Scrape menu and build ICS
+        run: python lunch_scraper.py --debug
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/lunch.ics data/menus.json
+          if git diff --cached --quiet; then
+            echo "Menu unchanged."
+          else
+            git commit -m "Update lunch menu $(date -u +%Y-%m-%d)"
+            git push
+          fi

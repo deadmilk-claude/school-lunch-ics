@@ -1,0 +1,4205 @@
+{
+ "days": {
+  "2026-11-02": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Chicken & Cheese Quesadilla",
+     "category": "Entree",
+     "description": "hand crafted grilled flour tortilla filled with juicy chicken and melty cheese",
+     "allergens": "Milk,Wheat",
+     "calories": "444"
+    },
+    {
+     "name": "Cheeseburger",
+     "category": "Entree",
+     "description": "burger topped with cheese on a freshly toasted bun",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "356"
+    },
+    {
+     "name": "Classic Beef Burger",
+     "category": "Entree",
+     "description": "beef burger on a freshly toasted bun",
+     "allergens": "Wheat",
+     "calories": "321"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Roasted Parmesan Butternut Squash",
+     "category": "Side",
+     "description": "roasted butternut squash topped with Parmesan cheese",
+     "allergens": "Milk",
+     "calories": "113"
+    },
+    {
+     "name": "Fresh Apple",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "72"
+    },
+    {
+     "name": "Pineapple Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Cucumber Coins",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "6"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-03": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Steamed Chicken and Vegetable Dumplings",
+     "category": "Entree",
+     "description": "stuffed dumplings perfect for dipping in your favorite seasoned sauce",
+     "allergens": "Sesame,Soy,Wheat",
+     "calories": "240"
+    },
+    {
+     "name": "Vegetable Fried Rice",
+     "category": "Side",
+     "description": "rice sauteed with soy sauce and vegetables",
+     "allergens": "Egg,Soy,Wheat",
+     "calories": "226"
+    },
+    {
+     "name": "Chicken & Broccoli Alfredo",
+     "category": "Entree",
+     "description": "grilled chicken and broccoli florets tossed in a creamy sauce over tender pasta",
+     "allergens": "Milk,Wheat",
+     "calories": "340"
+    },
+    {
+     "name": "Classic Chef Salad",
+     "category": "Entree",
+     "description": "fresh lettuce topped with sliced deli meats and cheeses",
+     "allergens": "Egg,Milk,Sesame,Soy,Wheat",
+     "calories": "328"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Pinto Beans",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Pinto Bean Confetti Salad",
+     "category": "Side",
+     "description": "pinto beans sauteed with peppers, onion and garlic",
+     "allergens": "",
+     "calories": "113"
+    },
+    {
+     "name": "Fresh Orange",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "65"
+    },
+    {
+     "name": "Honeydew and Cantaloupe Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "12"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    },
+    {
+     "name": "Syrup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "30"
+    }
+   ]
+  },
+  "2026-11-04": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Crispy Chicken Drumstick",
+     "category": "Entree",
+     "description": "tender chicken drumstick breaded and baked until crispy",
+     "allergens": "Wheat",
+     "calories": "296"
+    },
+    {
+     "name": "Whole Grain Biscuit",
+     "category": "Side",
+     "description": "",
+     "allergens": "Milk,Wheat",
+     "calories": "200"
+    },
+    {
+     "name": "Meatball Hero",
+     "category": "Entree",
+     "description": "freshly baked meatballs mixed in a rich tomato sauce inside a soft roll topped with melted mozzarella",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "403"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Side Garden Salad",
+     "category": "Side",
+     "description": "fresh lettuce and tomato salad",
+     "allergens": "",
+     "calories": "15"
+    },
+    {
+     "name": "Fresh Pear",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "73"
+    },
+    {
+     "name": "Berry Cup",
+     "category": "Side",
+     "description": "Mixed blueberries and strawberries",
+     "allergens": "",
+     "calories": "32"
+    },
+    {
+     "name": "Celery Sticks",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-05": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Frito Meat Pie",
+     "category": "Entree",
+     "description": "hearty chili with tomatoes, spicy peppers and beans topped with cheddar cheese and corn chips",
+     "allergens": "Milk",
+     "calories": "439"
+    },
+    {
+     "name": "Crunch Wrap Taco",
+     "category": "Entree",
+     "description": "fiesta-style meat with melted cheese arranged in a hard taco shell surrounded by a tortilla",
+     "allergens": "Milk,Wheat",
+     "calories": "523"
+    },
+    {
+     "name": "Simply Boxed Yogurt Power Pack",
+     "category": "Entree",
+     "description": "freshly made meal with yogurt, diced cheese, granola and dried fruit",
+     "allergens": "Milk",
+     "calories": "588"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Sweet Corn",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "70"
+    },
+    {
+     "name": "Fresh Banana",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "115"
+    },
+    {
+     "name": "Applesauce",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "52"
+    },
+    {
+     "name": "Fresh Broccoli",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "34"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-06": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Cheese Pizza",
+     "category": "Entree",
+     "description": "fresh pizza dough layered with tomato sauce, topped with cheese and baked until crisp",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "406"
+    },
+    {
+     "name": "Pepperoni Pizza",
+     "category": "Entree",
+     "description": "fresh dough layered with sauce, topped with cheese and pepperoni and baked until crisp",
+     "allergens": "Milk,Wheat",
+     "calories": "417"
+    },
+    {
+     "name": "BBQ Chicken Flatbread",
+     "category": "Entree",
+     "description": "Chicken with BBQ sauce and cheddar cheese in toasted flatbread",
+     "allergens": "Milk,Wheat",
+     "calories": "406"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Sweet Potato Fries",
+     "category": "Side",
+     "description": "crispy sweet potato fries baked to perfection",
+     "allergens": "",
+     "calories": "110"
+    },
+    {
+     "name": "Baby Carrots",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "15"
+    },
+    {
+     "name": "Apple Slices",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "30"
+    },
+    {
+     "name": "Sliced Peaches",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    },
+    {
+     "name": "Simply Boxed Yogurt Power Pack",
+     "category": "Entree",
+     "description": "freshly made meal with yogurt, diced cheese, granola and dried fruit",
+     "allergens": "Milk",
+     "calories": "588"
+    }
+   ]
+  },
+  "2026-11-09": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Chicken Parmesan Sandwich",
+     "category": "Entree",
+     "description": "chicken patty smothered in tomato sauce, topped with melted cheese assembled in-house on a roll",
+     "allergens": "Milk,Wheat",
+     "calories": "465"
+    },
+    {
+     "name": "Stuffed Breadstick",
+     "category": "Entree",
+     "description": "",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "140"
+    },
+    {
+     "name": "Classic Chef Salad",
+     "category": "Entree",
+     "description": "fresh lettuce topped with sliced deli meats and cheeses",
+     "allergens": "Egg,Milk,Sesame,Soy,Wheat",
+     "calories": "328"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Oven Baked Fries",
+     "category": "Side",
+     "description": "crispy fries baked to perfection",
+     "allergens": "",
+     "calories": "101"
+    },
+    {
+     "name": "Cucumber Coins",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "6"
+    },
+    {
+     "name": "Fresh Apple",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "72"
+    },
+    {
+     "name": "Pineapple Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-10": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Incredibowls General Tso's Chicken",
+     "category": "Entree",
+     "description": "General Tso's seasoned chicken with brown rice, broccoli, and scallions",
+     "allergens": "Soy,Wheat",
+     "calories": "535"
+    },
+    {
+     "name": "Chicken and Waffles",
+     "category": "Entree",
+     "description": "crispy chicken placed on top of fluffy waffles",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "449"
+    },
+    {
+     "name": "Fruity Parfait",
+     "category": "Entree",
+     "description": "vanilla yogurt topped with strawberries, blueberries, and crunchy granola",
+     "allergens": "Milk",
+     "calories": "565"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Crispy Potato Puffs",
+     "category": "Side",
+     "description": "crisp potato puffs baked to perfection",
+     "allergens": "",
+     "calories": "131"
+    },
+    {
+     "name": "Berry Cup",
+     "category": "Side",
+     "description": "Mixed blueberries and strawberries",
+     "allergens": "",
+     "calories": "32"
+    },
+    {
+     "name": "Celery Sticks",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-11": {
+   "closed": false,
+   "items": [
+    {
+     "name": "French Toast",
+     "category": "Entree",
+     "description": "French toast baked to perfection",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "421"
+    },
+    {
+     "name": "Pancake, Egg and Cheese Breakfast Sandwich",
+     "category": "Entree",
+     "description": "",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Classic Chef Salad",
+     "category": "Entree",
+     "description": "fresh lettuce topped with sliced deli meats and cheeses",
+     "allergens": "Egg,Milk,Sesame,Soy,Wheat",
+     "calories": "328"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Sauteed Kale",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "38"
+    },
+    {
+     "name": "Celery Sticks",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Fresh Pear",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "73"
+    },
+    {
+     "name": "Berry Cup",
+     "category": "Side",
+     "description": "Mixed blueberries and strawberries",
+     "allergens": "",
+     "calories": "32"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-12": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Walking Taco",
+     "category": "Entree",
+     "description": "mexi-style taco meat paired with crispy chips",
+     "allergens": "",
+     "calories": "314"
+    },
+    {
+     "name": "Pizzadilla Quesadilla",
+     "category": "Entree",
+     "description": "grilled tortilla filled with melty cheese, tomato sauce, salsa, and pepperoni",
+     "allergens": "Milk,Wheat",
+     "calories": "706"
+    },
+    {
+     "name": "Classic Chef Salad",
+     "category": "Entree",
+     "description": "fresh lettuce topped with sliced deli meats and cheeses",
+     "allergens": "Egg,Milk,Sesame,Soy,Wheat",
+     "calories": "328"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Glazed Carrots",
+     "category": "Side",
+     "description": "carrots in a buttery brown sugar glaze",
+     "allergens": "Milk",
+     "calories": "83"
+    },
+    {
+     "name": "Fresh Broccoli",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "34"
+    },
+    {
+     "name": "Fresh Banana",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "115"
+    },
+    {
+     "name": "Applesauce",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "52"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-13": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Cheese Pizza",
+     "category": "Entree",
+     "description": "fresh pizza dough layered with tomato sauce, topped with cheese and baked until crisp",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "406"
+    },
+    {
+     "name": "Pepperoni Pizza",
+     "category": "Entree",
+     "description": "fresh dough layered with sauce, topped with cheese and pepperoni and baked until crisp",
+     "allergens": "Milk,Wheat",
+     "calories": "417"
+    },
+    {
+     "name": "Bacon Pizza",
+     "category": "Entree",
+     "description": "handmade pizza topped with sauce, melted mozzarella and crispy bacon pieces",
+     "allergens": "Milk,Wheat",
+     "calories": "414"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Cauliflower Popcorn",
+     "category": "Side",
+     "description": "Side of cauliflower pieces tossed with oil and spices.",
+     "allergens": "",
+     "calories": "24"
+    },
+    {
+     "name": "Baby Carrots",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "15"
+    },
+    {
+     "name": "Sliced Peaches",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Apple Slices",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "30"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    },
+    {
+     "name": "Classic Chef Salad",
+     "category": "Entree",
+     "description": "fresh lettuce topped with sliced deli meats and cheeses",
+     "allergens": "Egg,Milk,Sesame,Soy,Wheat",
+     "calories": "328"
+    }
+   ]
+  },
+  "2026-11-16": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Chicken Nuggets",
+     "category": "Entree",
+     "description": "crispy breaded chicken nuggets perfect for dipping in your favorite sauce",
+     "allergens": "Soy,Wheat",
+     "calories": "260"
+    },
+    {
+     "name": "Wheat Dinner Roll",
+     "category": "Side",
+     "description": "",
+     "allergens": "Milk,Egg,Wheat",
+     "calories": "140"
+    },
+    {
+     "name": "Homemade Mac & Cheese",
+     "category": "Entree",
+     "description": "pasta in cheese sauce, garnished with parsley",
+     "allergens": "Milk,Wheat",
+     "calories": "442"
+    },
+    {
+     "name": "Fruity Parfait",
+     "category": "Entree",
+     "description": "vanilla yogurt topped with strawberries, blueberries, and crunchy granola",
+     "allergens": "Milk",
+     "calories": "565"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Lemon Parmesan Peas",
+     "category": "Side",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "157"
+    },
+    {
+     "name": "Cucumber Coins",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "6"
+    },
+    {
+     "name": "Fresh Apple",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "72"
+    },
+    {
+     "name": "Pineapple Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-17": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Nachos Grande",
+     "category": "Entree",
+     "description": "tortilla chips topped with freshly prepared mexi style meat and cheese",
+     "allergens": "Milk",
+     "calories": "404"
+    },
+    {
+     "name": "Smothered Tex Mex Burrito",
+     "category": "Entree",
+     "description": "mexi-style meat, rice folded inside a soft tortilla topped with cheese sauce",
+     "allergens": "Milk,Wheat",
+     "calories": "596"
+    },
+    {
+     "name": "Fruity Parfait",
+     "category": "Entree",
+     "description": "vanilla yogurt topped with strawberries, blueberries, and crunchy granola",
+     "allergens": "Milk",
+     "calories": "565"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Pinto Beans",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Fresh Orange",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "65"
+    },
+    {
+     "name": "Honeydew and Cantaloupe Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "12"
+    },
+    {
+     "name": "Pinto Bean Confetti Salad",
+     "category": "Side",
+     "description": "pinto beans sauteed with peppers, onion and garlic",
+     "allergens": "",
+     "calories": "113"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-18": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Roasted Turkey with Gravy",
+     "category": "Entree",
+     "description": "oven roasted turkey breast smothered with gravy",
+     "allergens": "Wheat",
+     "calories": "157"
+    },
+    {
+     "name": "Homemade Stuffing",
+     "category": "Side",
+     "description": "",
+     "allergens": "Egg,Milk,Sesame,Soy,Wheat",
+     "calories": "323"
+    },
+    {
+     "name": "Chicken Nuggets",
+     "category": "Entree",
+     "description": "crispy breaded chicken nuggets perfect for dipping in your favorite sauce",
+     "allergens": "Soy,Wheat",
+     "calories": "260"
+    },
+    {
+     "name": "Strawberry Field Spinach Salad",
+     "category": "Entree",
+     "description": "fresh spinach tossed with strawberries, cucumbers and sunflower seeds",
+     "allergens": "",
+     "calories": "155"
+    },
+    {
+     "name": "Sweet Corn",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "88"
+    },
+    {
+     "name": "Homemade Mashed Potatoes",
+     "category": "Side",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "138"
+    },
+    {
+     "name": "Wheat Dinner Roll",
+     "category": "Side",
+     "description": "",
+     "allergens": "Milk,Egg,Wheat",
+     "calories": "140"
+    },
+    {
+     "name": "Blueberry Cobbler",
+     "category": "Side",
+     "description": "Warmed blueberries mixed with cinnamon and a crumbly biscuit topping.",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "276"
+    },
+    {
+     "name": "100% Apple Juice",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "60"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    }
+   ]
+  },
+  "2026-11-19": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Mozzarella Sticks",
+     "category": "Entree",
+     "description": "crispy mozzarella sticks filled with gooey cheese, perfect for dipping into your favorite sauce",
+     "allergens": "Milk,Wheat",
+     "calories": "400"
+    },
+    {
+     "name": "Homemade Pasta & Meatballs",
+     "category": "Entree",
+     "description": "freshly baked meatballs with tomato sauce over pasta",
+     "allergens": "Soy,Wheat",
+     "calories": "419"
+    },
+    {
+     "name": "Fruity Parfait",
+     "category": "Entree",
+     "description": "vanilla yogurt topped with strawberries, blueberries, and crunchy granola",
+     "allergens": "Milk",
+     "calories": "565"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Cajun Roasted Broccoli",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "13"
+    },
+    {
+     "name": "Fresh Banana",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "115"
+    },
+    {
+     "name": "Applesauce",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "52"
+    },
+    {
+     "name": "Fresh Broccoli",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "34"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-20": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Cheese Pizza",
+     "category": "Entree",
+     "description": "fresh pizza dough layered with tomato sauce, topped with cheese and baked until crisp",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "406"
+    },
+    {
+     "name": "Pepperoni Pizza",
+     "category": "Entree",
+     "description": "fresh dough layered with sauce, topped with cheese and pepperoni and baked until crisp",
+     "allergens": "Milk,Wheat",
+     "calories": "417"
+    },
+    {
+     "name": "Hand Crafted Buffalo Chicken Pizza",
+     "category": "Entree",
+     "description": "fresh dough layered with sauce, topped with cheese and Buffalo chicken pieces and baked until crisp",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "428"
+    },
+    {
+     "name": "Fruity Parfait",
+     "category": "Entree",
+     "description": "vanilla yogurt topped with strawberries, blueberries, and crunchy granola",
+     "allergens": "Milk",
+     "calories": "565"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Sweet Potato Fries",
+     "category": "Side",
+     "description": "crispy sweet potato fries baked to perfection",
+     "allergens": "",
+     "calories": "110"
+    },
+    {
+     "name": "Baby Carrots",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "15"
+    },
+    {
+     "name": "Apple Slices",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "30"
+    },
+    {
+     "name": "Sliced Peaches",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-23": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Chicken & Cheese Quesadilla",
+     "category": "Entree",
+     "description": "hand crafted grilled flour tortilla filled with juicy chicken and melty cheese",
+     "allergens": "Milk,Wheat",
+     "calories": "444"
+    },
+    {
+     "name": "Cheeseburger",
+     "category": "Entree",
+     "description": "burger topped with cheese on a freshly toasted bun",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "356"
+    },
+    {
+     "name": "Classic Beef Burger",
+     "category": "Entree",
+     "description": "beef burger on a freshly toasted bun",
+     "allergens": "Wheat",
+     "calories": "321"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Roasted Parmesan Butternut Squash",
+     "category": "Side",
+     "description": "roasted butternut squash topped with Parmesan cheese",
+     "allergens": "Milk",
+     "calories": "113"
+    },
+    {
+     "name": "Fresh Apple",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "72"
+    },
+    {
+     "name": "Pineapple Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Cucumber Coins",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "6"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-24": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Chicken Bowl with Gravy",
+     "category": "Entree",
+     "description": "chicken layered with mashed potatoes and corn, smothered in gravy",
+     "allergens": "Soy,Wheat",
+     "calories": "374"
+    },
+    {
+     "name": "Soft Tacos",
+     "category": "Entree",
+     "description": "freshly prepared fiesta-style meat with melted cheese wrapped in a warm soft taco shell",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "520"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Charro Beans",
+     "category": "Side",
+     "description": "cilantro seasoned pinto beans",
+     "allergens": "",
+     "calories": "362"
+    },
+    {
+     "name": "Pinto Bean Confetti Salad",
+     "category": "Side",
+     "description": "pinto beans sauteed with peppers, onion and garlic",
+     "allergens": "",
+     "calories": "113"
+    },
+    {
+     "name": "Fresh Orange",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "65"
+    },
+    {
+     "name": "Honeydew and Cantaloupe Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "12"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-25": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Crispy Chicken Drumstick",
+     "category": "Entree",
+     "description": "tender chicken drumstick breaded and baked until crispy",
+     "allergens": "Wheat",
+     "calories": "296"
+    },
+    {
+     "name": "Whole Grain Biscuit",
+     "category": "Side",
+     "description": "",
+     "allergens": "Milk,Wheat",
+     "calories": "200"
+    },
+    {
+     "name": "Meatball Hero",
+     "category": "Entree",
+     "description": "freshly baked meatballs mixed in a rich tomato sauce inside a soft roll topped with melted mozzarella",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "403"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Side Garden Salad",
+     "category": "Side",
+     "description": "fresh lettuce and tomato salad",
+     "allergens": "",
+     "calories": "15"
+    },
+    {
+     "name": "Fresh Pear",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "73"
+    },
+    {
+     "name": "Berry Cup",
+     "category": "Side",
+     "description": "Mixed blueberries and strawberries",
+     "allergens": "",
+     "calories": "32"
+    },
+    {
+     "name": "Celery Sticks",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-26": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Chicken Lo Mein",
+     "category": "Entree",
+     "description": "tender chicken sauteed with vegetables and lo mein noodles",
+     "allergens": "Soy,Wheat",
+     "calories": "358"
+    },
+    {
+     "name": "Chicken Fried Steak",
+     "category": "Entree",
+     "description": "seasoned beef in a breaded patty",
+     "allergens": "Soy,Wheat",
+     "calories": "260"
+    },
+    {
+     "name": "Country Sausage Gravy",
+     "category": "Side",
+     "description": "Creamy, full-bodied, and hearty with moist, tender pork sausage and a flavorful measure of seasoning",
+     "allergens": "Milk,Wheat",
+     "calories": "90"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Mashed Potatoes",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Fresh Banana",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "115"
+    },
+    {
+     "name": "Applesauce",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "52"
+    },
+    {
+     "name": "Fresh Broccoli",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "34"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-27": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Cheese Pizza",
+     "category": "Entree",
+     "description": "fresh pizza dough layered with tomato sauce, topped with cheese and baked until crisp",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "406"
+    },
+    {
+     "name": "Pepperoni Pizza",
+     "category": "Entree",
+     "description": "fresh dough layered with sauce, topped with cheese and pepperoni and baked until crisp",
+     "allergens": "Milk,Wheat",
+     "calories": "417"
+    },
+    {
+     "name": "Italian Sausage Flatbread",
+     "category": "Entree",
+     "description": "Italian sausage with tomato sauce and mozzarella in toasted flatbread",
+     "allergens": "Milk,Wheat",
+     "calories": "338"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Cauliflower Popcorn",
+     "category": "Side",
+     "description": "Side of cauliflower pieces tossed with oil and spices.",
+     "allergens": "",
+     "calories": "24"
+    },
+    {
+     "name": "Baby Carrots",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "15"
+    },
+    {
+     "name": "Sliced Peaches",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Apple Slices",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "30"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-11-30": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Sweet & Sour Chicken Sauce & Toss",
+     "category": "Entree",
+     "description": "popcorn chicken in a sweet & sour sauce",
+     "allergens": "Soy,Wheat",
+     "calories": "286"
+    },
+    {
+     "name": "Brown Rice",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "107"
+    },
+    {
+     "name": "Grilled Cheese Sandwich Meltdown Café",
+     "category": "Entree",
+     "description": "golden toasted bread with melted gooey cheese pressed and prepared in-house",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "383"
+    },
+    {
+     "name": "Applesauce",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "50"
+    },
+    {
+     "name": "Pineapple Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Glazed Carrots",
+     "category": "Side",
+     "description": "carrots in a buttery brown sugar glaze",
+     "allergens": "Milk",
+     "calories": "83"
+    },
+    {
+     "name": "Green Beans",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "28"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    }
+   ]
+  },
+  "2026-12-01": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Crunch Wrap Taco",
+     "category": "Entree",
+     "description": "fiesta-style meat with melted cheese arranged in a hard taco shell surrounded by a tortilla",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "490"
+    },
+    {
+     "name": "Two Cheese Quesadilla",
+     "category": "Entree",
+     "description": "grilled cheese quesadilla",
+     "allergens": "Milk,Wheat",
+     "calories": "502"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Refried Beans",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "113"
+    },
+    {
+     "name": "Sweet Corn",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "70"
+    },
+    {
+     "name": "Sliced Peaches",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "60"
+    },
+    {
+     "name": "Diced Pear Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "60"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    }
+   ]
+  },
+  "2026-12-02": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Whole Grain Waffles with Sausage",
+     "category": "Entree",
+     "description": "light and crispy waffles served with a sausage patty",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "300"
+    },
+    {
+     "name": "Scrambled Eggs",
+     "category": "Entree",
+     "description": "",
+     "allergens": "Egg,Milk",
+     "calories": "119"
+    },
+    {
+     "name": "Crispy Chicken Sandwich",
+     "category": "Entree",
+     "description": "warm crispy breaded chicken on a bun prepared in-house",
+     "allergens": "Sesame,Wheat",
+     "calories": "460"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Crispy Potato Puffs",
+     "category": "Side",
+     "description": "crisp potato puffs baked to perfection",
+     "allergens": "",
+     "calories": "131"
+    },
+    {
+     "name": "Steamed Broccoli",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "20"
+    },
+    {
+     "name": "Raisins",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "110"
+    },
+    {
+     "name": "Mixed Fruit Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "60"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    }
+   ]
+  },
+  "2026-12-03": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Sweet & Sour Chicken Sauce & Toss",
+     "category": "Entree",
+     "description": "popcorn chicken in a sweet & sour sauce",
+     "allergens": "Soy,Wheat",
+     "calories": "326"
+    },
+    {
+     "name": "Soba Noodle Salad with Edamame",
+     "category": "Entree",
+     "description": "soba noodles with onions, carrots, edamame and peppers tossed in dressing",
+     "allergens": "Soy,Wheat",
+     "calories": "215"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Stir Fry Vegetables",
+     "category": "Side",
+     "description": "",
+     "allergens": "Soy,Wheat",
+     "calories": "43"
+    },
+    {
+     "name": "Garden Salad",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "26"
+    },
+    {
+     "name": "Sliced Apples",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "34"
+    },
+    {
+     "name": "Sliced Peaches",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "60"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-04": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Cheese Pizza",
+     "category": "Entree",
+     "description": "fresh pizza dough layered with tomato sauce, topped with cheese and baked until crisp",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "406"
+    },
+    {
+     "name": "Pepperoni Pizza",
+     "category": "Entree",
+     "description": "fresh dough layered with sauce, topped with cheese and pepperoni and baked until crisp",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "429"
+    },
+    {
+     "name": "Margherita Pizza",
+     "category": "Entree",
+     "description": "freshly prepared dough brushed with garlic and oil, topped with tomato sauce, mozzarella, fresh tomatoes and basil",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "388"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Fresh Banana",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "115"
+    },
+    {
+     "name": "Diced Pear Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "60"
+    },
+    {
+     "name": "Steamed Zucchini",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "12"
+    },
+    {
+     "name": "Celery Sticks",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    }
+   ]
+  },
+  "2026-12-07": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Meatball Sliders",
+     "category": "Entree",
+     "description": "baked, sliced meatballs topped with tomato sauce, mozzarella and parmesan cheese",
+     "allergens": "Milk,Sesame,Soy,Wheat",
+     "calories": "361"
+    },
+    {
+     "name": "Pasta with Sauce",
+     "category": "Entree",
+     "description": "whole grain penne in pomodoro sauce",
+     "allergens": "Wheat",
+     "calories": "256"
+    },
+    {
+     "name": "Shredded Parmesan Cheese",
+     "category": "Side",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "113"
+    },
+    {
+     "name": "String Cheese",
+     "category": "Side",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "90"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Carrot Dippers",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "25"
+    },
+    {
+     "name": "Steamed Broccoli",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "8"
+    },
+    {
+     "name": "Fresh Apple",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "72"
+    },
+    {
+     "name": "Diced Peach Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "90"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-08": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Chicken and Cheese Enchilada",
+     "category": "Entree",
+     "description": "chicken, cheese and rice rolled in a tortilla and baked with salsa over top",
+     "allergens": "Milk,Wheat",
+     "calories": "537"
+    },
+    {
+     "name": "Two Cheese Quesadilla",
+     "category": "Entree",
+     "description": "grilled cheese quesadilla",
+     "allergens": "Milk,Wheat",
+     "calories": "502"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Refried Beans",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "113"
+    },
+    {
+     "name": "Sauteed Spinach",
+     "category": "Side",
+     "description": "seasoned spinach sauteed in oil",
+     "allergens": "",
+     "calories": "15"
+    },
+    {
+     "name": "Fresh Pear",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "73"
+    },
+    {
+     "name": "Pineapple Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-09": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Cheeseburger",
+     "category": "Entree",
+     "description": "burger topped with cheese on a freshly toasted bun",
+     "allergens": "Milk,Sesame,Soy,Wheat",
+     "calories": "336"
+    },
+    {
+     "name": "Classic Beef Burger",
+     "category": "Entree",
+     "description": "beef burger on a freshly toasted bun",
+     "allergens": "Sesame,Soy,Wheat",
+     "calories": "301"
+    },
+    {
+     "name": "Grilled Cheese Sandwich Meltdown Café",
+     "category": "Entree",
+     "description": "golden toasted bread with melted gooey cheese pressed and prepared in-house",
+     "allergens": "Milk,Sesame,Soy,Wheat",
+     "calories": "424"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Smiley Fries",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "130"
+    },
+    {
+     "name": "Green Beans",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "28"
+    },
+    {
+     "name": "Sliced Oranges",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "45"
+    },
+    {
+     "name": "Mixed Fruit Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "60"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-10": {
+   "closed": false,
+   "items": [
+    {
+     "name": "General Tso's Chicken Wrap",
+     "category": "Entree",
+     "description": "grilled chicken, julienned carrots and lettuce on tortilla wrap spread with General Tso’s sauce",
+     "allergens": "Soy,Wheat",
+     "calories": "635"
+    },
+    {
+     "name": "Soba Noodle Salad with Edamame",
+     "category": "Entree",
+     "description": "soba noodles with onions, carrots, edamame and peppers tossed in dressing",
+     "allergens": "Soy,Wheat",
+     "calories": "215"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Stir Fry Vegetables",
+     "category": "Side",
+     "description": "",
+     "allergens": "Soy,Wheat",
+     "calories": "43"
+    },
+    {
+     "name": "Garden Salad",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "26"
+    },
+    {
+     "name": "Sliced Apples",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "34"
+    },
+    {
+     "name": "Sliced Peaches",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "60"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-11": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Cheese Pizza",
+     "category": "Entree",
+     "description": "fresh pizza dough layered with tomato sauce, topped with cheese and baked until crisp",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "406"
+    },
+    {
+     "name": "Pepperoni Pizza",
+     "category": "Entree",
+     "description": "fresh dough layered with sauce, topped with cheese and pepperoni and baked until crisp",
+     "allergens": "Milk,Wheat",
+     "calories": "417"
+    },
+    {
+     "name": "Spinach Bianco Pizza",
+     "category": "Entree",
+     "description": "fresh whole grain dough brushed with garlic and oil, topped with low fat mozzarella, fresh basil and spinach, baked to perfection",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "368"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Fresh Banana",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "115"
+    },
+    {
+     "name": "Diced Pear Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "60"
+    },
+    {
+     "name": "Steamed Zucchini",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "12"
+    },
+    {
+     "name": "Celery Sticks",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-14": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Chicken Parm \"Poppers\" Over Pasta",
+     "category": "Entree",
+     "description": "WG breaded chicken over pasta topped with tomato sauce and melted mozzarella cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "501"
+    },
+    {
+     "name": "Pasta with Sauce",
+     "category": "Entree",
+     "description": "whole grain penne in pomodoro sauce",
+     "allergens": "Wheat",
+     "calories": "256"
+    },
+    {
+     "name": "Shredded Parmesan Cheese",
+     "category": "Side",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "113"
+    },
+    {
+     "name": "String Cheese",
+     "category": "Side",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "90"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Carrot Dippers",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "25"
+    },
+    {
+     "name": "Steamed Broccoli",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "8"
+    },
+    {
+     "name": "Fresh Apple",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "72"
+    },
+    {
+     "name": "Diced Peach Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "90"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-15": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Nachos Grande",
+     "category": "Entree",
+     "description": "tortilla chips topped with freshly prepared mexi style meat and cheese",
+     "allergens": "Milk,Soy",
+     "calories": "472"
+    },
+    {
+     "name": "Two Cheese Quesadilla",
+     "category": "Entree",
+     "description": "grilled cheese quesadilla",
+     "allergens": "Milk,Wheat",
+     "calories": "502"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Refried Beans",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "113"
+    },
+    {
+     "name": "Sauteed Spinach",
+     "category": "Side",
+     "description": "seasoned spinach sauteed in oil",
+     "allergens": "",
+     "calories": "15"
+    },
+    {
+     "name": "Fresh Pear",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "73"
+    },
+    {
+     "name": "Pineapple Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-16": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Chicken Nuggets",
+     "category": "Entree",
+     "description": "crispy breaded chicken nuggets perfect for dipping in your favorite sauce",
+     "allergens": "Soy,Wheat",
+     "calories": "260"
+    },
+    {
+     "name": "Grilled Cheese Sandwich Meltdown Café",
+     "category": "Entree",
+     "description": "golden toasted bread with melted gooey cheese pressed and prepared in-house",
+     "allergens": "Milk,Sesame,Soy,Wheat",
+     "calories": "424"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Crispy Potato Puffs",
+     "category": "Side",
+     "description": "crisp potato puffs baked to perfection",
+     "allergens": "",
+     "calories": "131"
+    },
+    {
+     "name": "Green Beans",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "28"
+    },
+    {
+     "name": "Sliced Oranges",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "45"
+    },
+    {
+     "name": "Mixed Fruit Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "60"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-17": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Cheese Pizza",
+     "category": "Entree",
+     "description": "fresh pizza dough layered with tomato sauce, topped with cheese and baked until crisp",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "408"
+    },
+    {
+     "name": "Pepperoni Pizza",
+     "category": "Entree",
+     "description": "fresh dough layered with sauce, topped with cheese and pepperoni and baked until crisp",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "393"
+    },
+    {
+     "name": "Mac & Cheese Pizza",
+     "category": "Entree",
+     "description": "fresh pizza dough topped with mozzarella, cheddar, and macaroni and cheese and baked until crisp",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "417"
+    },
+    {
+     "name": "Garden Salad",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "26"
+    },
+    {
+     "name": "Sliced Apples",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "34"
+    },
+    {
+     "name": "Sliced Peaches",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "60"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    }
+   ]
+  },
+  "2026-12-18": {
+   "closed": false,
+   "items": [
+    {
+     "name": "Chicken Corn Dog",
+     "category": "Entree",
+     "description": "juicy chicken hot dog surrounded with a corn dog crust",
+     "allergens": "Egg,Soy,Wheat",
+     "calories": "243"
+    },
+    {
+     "name": "Fresh Apple",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "72"
+    },
+    {
+     "name": "Carrot Dippers",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "25"
+    },
+    {
+     "name": "Cowboy Caviar",
+     "category": "Side",
+     "description": "black beans tossed with corn, pico, lime juice, cilantro and seasonings.",
+     "allergens": "",
+     "calories": "120"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    }
+   ]
+  },
+  "2026-12-21": {
+   "closed": true,
+   "items": []
+  },
+  "2026-12-22": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Chicken Bowl with Gravy",
+     "category": "Entree",
+     "description": "chicken layered with mashed potatoes and corn, smothered in gravy",
+     "allergens": "Soy,Wheat",
+     "calories": "374"
+    },
+    {
+     "name": "Soft Tacos",
+     "category": "Entree",
+     "description": "freshly prepared fiesta-style meat with melted cheese wrapped in a warm soft taco shell",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "520"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Charro Beans",
+     "category": "Side",
+     "description": "cilantro seasoned pinto beans",
+     "allergens": "",
+     "calories": "362"
+    },
+    {
+     "name": "Pinto Bean Confetti Salad",
+     "category": "Side",
+     "description": "pinto beans sauteed with peppers, onion and garlic",
+     "allergens": "",
+     "calories": "113"
+    },
+    {
+     "name": "Fresh Orange",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "65"
+    },
+    {
+     "name": "Honeydew and Cantaloupe Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "12"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    },
+    {
+     "name": "Chicken & Cheese Quesadilla",
+     "category": "Entree",
+     "description": "hand crafted grilled flour tortilla filled with juicy chicken and melty cheese",
+     "allergens": "Milk,Wheat",
+     "calories": "444"
+    },
+    {
+     "name": "Cheeseburger",
+     "category": "Entree",
+     "description": "burger topped with cheese on a freshly toasted bun",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "356"
+    },
+    {
+     "name": "Classic Beef Burger",
+     "category": "Entree",
+     "description": "beef burger on a freshly toasted bun",
+     "allergens": "Wheat",
+     "calories": "321"
+    },
+    {
+     "name": "Roasted Parmesan Butternut Squash",
+     "category": "Side",
+     "description": "roasted butternut squash topped with Parmesan cheese",
+     "allergens": "Milk",
+     "calories": "113"
+    },
+    {
+     "name": "Fresh Apple",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "72"
+    },
+    {
+     "name": "Pineapple Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Cucumber Coins",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "6"
+    }
+   ]
+  },
+  "2026-12-23": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Crispy Chicken Drumstick",
+     "category": "Entree",
+     "description": "tender chicken drumstick breaded and baked until crispy",
+     "allergens": "Wheat",
+     "calories": "296"
+    },
+    {
+     "name": "Whole Grain Biscuit",
+     "category": "Side",
+     "description": "",
+     "allergens": "Milk,Wheat",
+     "calories": "200"
+    },
+    {
+     "name": "Meatball Hero",
+     "category": "Entree",
+     "description": "freshly baked meatballs mixed in a rich tomato sauce inside a soft roll topped with melted mozzarella",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "403"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Side Garden Salad",
+     "category": "Side",
+     "description": "fresh lettuce and tomato salad",
+     "allergens": "",
+     "calories": "15"
+    },
+    {
+     "name": "Berry Cup",
+     "category": "Side",
+     "description": "Mixed blueberries and strawberries",
+     "allergens": "",
+     "calories": "32"
+    },
+    {
+     "name": "Celery Sticks",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    },
+    {
+     "name": "Chicken Lo Mein",
+     "category": "Entree",
+     "description": "tender chicken sauteed with vegetables and lo mein noodles",
+     "allergens": "Soy,Wheat",
+     "calories": "358"
+    },
+    {
+     "name": "Chicken Fried Steak",
+     "category": "Entree",
+     "description": "seasoned beef in a breaded patty",
+     "allergens": "Soy,Wheat",
+     "calories": "260"
+    },
+    {
+     "name": "Country Sausage Gravy",
+     "category": "Side",
+     "description": "Creamy, full-bodied, and hearty with moist, tender pork sausage and a flavorful measure of seasoning",
+     "allergens": "Milk,Wheat",
+     "calories": "90"
+    },
+    {
+     "name": "Mashed Potatoes",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Fresh Banana",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "115"
+    },
+    {
+     "name": "Applesauce",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "52"
+    },
+    {
+     "name": "Fresh Broccoli",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "34"
+    }
+   ]
+  },
+  "2026-12-24": {
+   "closed": true,
+   "items": []
+  },
+  "2026-12-25": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Cheese Pizza",
+     "category": "Entree",
+     "description": "fresh pizza dough layered with tomato sauce, topped with cheese and baked until crisp",
+     "allergens": "Egg,Milk,Soy,Wheat",
+     "calories": "406"
+    },
+    {
+     "name": "Pepperoni Pizza",
+     "category": "Entree",
+     "description": "fresh dough layered with sauce, topped with cheese and pepperoni and baked until crisp",
+     "allergens": "Milk,Wheat",
+     "calories": "417"
+    },
+    {
+     "name": "Italian Sausage Flatbread",
+     "category": "Entree",
+     "description": "Italian sausage with tomato sauce and mozzarella in toasted flatbread",
+     "allergens": "Milk,Wheat",
+     "calories": "338"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Cauliflower Popcorn",
+     "category": "Side",
+     "description": "Side of cauliflower pieces tossed with oil and spices.",
+     "allergens": "",
+     "calories": "24"
+    },
+    {
+     "name": "Baby Carrots",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "15"
+    },
+    {
+     "name": "Sliced Peaches",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Apple Slices",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "30"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-28": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Sweet & Sour Chicken Sauce & Toss",
+     "category": "Entree",
+     "description": "popcorn chicken in a sweet & sour sauce",
+     "allergens": "Soy,Wheat",
+     "calories": "286"
+    },
+    {
+     "name": "Brown Rice",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "107"
+    },
+    {
+     "name": "Grilled Cheese Sandwich Meltdown Café",
+     "category": "Entree",
+     "description": "golden toasted bread with melted gooey cheese pressed and prepared in-house",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "383"
+    },
+    {
+     "name": "Italian Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly sliced cured meat and cheese on a roll topped with crisp lettuce and tomato",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "371"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Sauteed Zucchini",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "23"
+    },
+    {
+     "name": "Fresh Apple",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "72"
+    },
+    {
+     "name": "Pineapple Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Cucumber Coins",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "6"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-29": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Chicken Bowl with Gravy",
+     "category": "Entree",
+     "description": "chicken layered with mashed potatoes and corn, smothered in gravy",
+     "allergens": "Soy,Wheat",
+     "calories": "374"
+    },
+    {
+     "name": "Soft Tacos",
+     "category": "Entree",
+     "description": "freshly prepared fiesta-style meat with melted cheese wrapped in a warm soft taco shell",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "520"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Charro Beans",
+     "category": "Side",
+     "description": "cilantro seasoned pinto beans",
+     "allergens": "",
+     "calories": "362"
+    },
+    {
+     "name": "Pinto Bean Confetti Salad",
+     "category": "Side",
+     "description": "pinto beans sauteed with peppers, onion and garlic",
+     "allergens": "",
+     "calories": "113"
+    },
+    {
+     "name": "Fresh Orange",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "65"
+    },
+    {
+     "name": "Honeydew and Cantaloupe Cup",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "12"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-30": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Crispy Chicken Drumstick",
+     "category": "Entree",
+     "description": "tender chicken drumstick breaded and baked until crispy",
+     "allergens": "Wheat",
+     "calories": "296"
+    },
+    {
+     "name": "Whole Grain Biscuit",
+     "category": "Side",
+     "description": "",
+     "allergens": "Milk,Wheat",
+     "calories": "200"
+    },
+    {
+     "name": "Meatball Hero",
+     "category": "Entree",
+     "description": "freshly baked meatballs mixed in a rich tomato sauce inside a soft roll topped with melted mozzarella",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "403"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Side Garden Salad",
+     "category": "Side",
+     "description": "fresh lettuce and tomato salad",
+     "allergens": "",
+     "calories": "15"
+    },
+    {
+     "name": "Berry Cup",
+     "category": "Side",
+     "description": "Mixed blueberries and strawberries",
+     "allergens": "",
+     "calories": "32"
+    },
+    {
+     "name": "Celery Sticks",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  },
+  "2026-12-31": {
+   "closed": true,
+   "items": [
+    {
+     "name": "Chicken Lo Mein",
+     "category": "Entree",
+     "description": "tender chicken sauteed with vegetables and lo mein noodles",
+     "allergens": "Soy,Wheat",
+     "calories": "358"
+    },
+    {
+     "name": "Chicken Fried Steak",
+     "category": "Entree",
+     "description": "seasoned beef in a breaded patty",
+     "allergens": "Soy,Wheat",
+     "calories": "260"
+    },
+    {
+     "name": "Country Sausage Gravy",
+     "category": "Side",
+     "description": "Creamy, full-bodied, and hearty with moist, tender pork sausage and a flavorful measure of seasoning",
+     "allergens": "Milk,Wheat",
+     "calories": "90"
+    },
+    {
+     "name": "American Combo Sandwich",
+     "category": "Entree",
+     "description": "freshly made sandwich with thinly sliced turkey, ham and cheese",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "263"
+    },
+    {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
+     "name": "Mashed Potatoes",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "63"
+    },
+    {
+     "name": "Fresh Banana",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "115"
+    },
+    {
+     "name": "Applesauce",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "52"
+    },
+    {
+     "name": "Fresh Broccoli",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "34"
+    },
+    {
+     "name": "Fat Free Chocolate Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "110"
+    },
+    {
+     "name": "Unflavored 1% Low Fat Milk",
+     "category": "Beverage",
+     "description": "",
+     "allergens": "Milk",
+     "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
+    }
+   ]
+  }
+ }
+}
