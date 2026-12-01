@@ -2,9 +2,9 @@ name: Update lunch calendar
 
 on:
   schedule:
-    # Daily at 10:17 UTC (~4-5am Central). Menus change rarely, but this catches
-    # edits quickly; it only commits when the menu actually changed.
-    - cron: "17 10 * * *"
+    # Sundays at 11:17 UTC (5:17am CST / 6:17am CDT). It only commits when the
+    # menu actually changed. Use "Run workflow" on the Actions tab to refresh sooner.
+    - cron: "17 11 * * 0"
   workflow_dispatch: {}
 
 permissions:

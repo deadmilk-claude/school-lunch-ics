@@ -16,7 +16,8 @@ The site is a JavaScript app, so `lunch_scraper.py` opens the public page in hea
 chooses the configured menu in the site's "Change menu" picker, clicks to the next month, and records the
 menu data the page loads. That data is merged into `data/menus.json`, and `docs/lunch.ics` is regenerated.
 
-A GitHub Actions workflow (`.github/workflows/scrape.yml`) runs it daily and commits only when something changed.
+A GitHub Actions workflow (`.github/workflows/scrape.yml`) runs it every Sunday morning (Central time) and commits only when something changed.
+To refresh sooner, run **Update lunch calendar** by hand from the Actions tab.
 
 ## Setup
 
