@@ -2270,16 +2270,23 @@
    "closed": false,
    "items": [
     {
-     "name": "Whole Grain Waffles with Sausage",
+     "name": "Fluffy Whole Grain Waffles",
      "category": "Entree",
-     "description": "light and crispy waffles served with a sausage patty",
+     "description": "warm whole grain waffles",
      "allergens": "Egg,Milk,Soy,Wheat",
-     "calories": "300"
+     "calories": "160"
+    },
+    {
+     "name": "Sausage Patty",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "250"
     },
     {
      "name": "Scrambled Eggs",
-     "category": "Entree",
-     "description": "",
+     "category": "Side",
+     "description": "eggs cooked to scramble and fluffy",
      "allergens": "Egg,Milk",
      "calories": "119"
     },
@@ -2406,27 +2413,6 @@
      "description": "",
      "allergens": "Milk",
      "calories": "100"
-    },
-    {
-     "name": "Ranch Dressing",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "Milk,Egg",
-     "calories": "70"
-    },
-    {
-     "name": "Yellow Mustard Packet",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "",
-     "calories": "0"
-    },
-    {
-     "name": "Mayonaise",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "Egg",
-     "calories": "60"
     }
    ]
   },
@@ -2584,20 +2570,6 @@
      "description": "",
      "allergens": "Milk",
      "calories": "100"
-    },
-    {
-     "name": "Yellow Mustard Packet",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "",
-     "calories": "0"
-    },
-    {
-     "name": "Mayonaise",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "Egg",
-     "calories": "60"
     }
    ]
   },
@@ -2666,20 +2638,6 @@
      "description": "",
      "allergens": "Milk",
      "calories": "100"
-    },
-    {
-     "name": "Yellow Mustard Packet",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "",
-     "calories": "0"
-    },
-    {
-     "name": "Mayonaise",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "Egg",
-     "calories": "60"
     }
    ]
   },
@@ -2755,27 +2713,6 @@
      "description": "",
      "allergens": "Milk",
      "calories": "100"
-    },
-    {
-     "name": "Ketchup",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "",
-     "calories": "10"
-    },
-    {
-     "name": "Yellow Mustard Packet",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "",
-     "calories": "0"
-    },
-    {
-     "name": "Mayonaise",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "Egg",
-     "calories": "60"
     }
    ]
   },
@@ -2844,27 +2781,6 @@
      "description": "",
      "allergens": "Milk",
      "calories": "100"
-    },
-    {
-     "name": "Ranch Dressing",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "Milk,Egg",
-     "calories": "70"
-    },
-    {
-     "name": "Yellow Mustard Packet",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "",
-     "calories": "0"
-    },
-    {
-     "name": "Mayonaise",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "Egg",
-     "calories": "60"
     }
    ]
   },
@@ -2940,27 +2856,6 @@
      "description": "",
      "allergens": "Milk",
      "calories": "100"
-    },
-    {
-     "name": "Ranch Dressing",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "Milk,Egg",
-     "calories": "70"
-    },
-    {
-     "name": "Yellow Mustard Packet",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "",
-     "calories": "0"
-    },
-    {
-     "name": "Mayonaise",
-     "category": "Condiment",
-     "description": "",
-     "allergens": "Egg",
-     "calories": "60"
     }
    ]
   },
@@ -3043,6 +2938,20 @@
      "description": "",
      "allergens": "Milk",
      "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
     },
     {
      "name": "Yellow Mustard Packet",
@@ -3132,6 +3041,20 @@
      "description": "",
      "allergens": "Milk,Egg",
      "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
     },
     {
      "name": "Mayonaise",
@@ -3263,6 +3186,13 @@
      "calories": "417"
     },
     {
+     "name": "Turkey & Cheese Sandwich",
+     "category": "Entree",
+     "description": "freshly made and thinly sliced turkey and cheese sandwich",
+     "allergens": "Milk,Soy,Wheat",
+     "calories": "275"
+    },
+    {
      "name": "Garden Salad",
      "category": "Side",
      "description": "",
@@ -3296,6 +3226,34 @@
      "description": "",
      "allergens": "Milk",
      "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
     }
    ]
   },
@@ -3307,14 +3265,28 @@
      "category": "Entree",
      "description": "juicy chicken hot dog surrounded with a corn dog crust",
      "allergens": "Egg,Soy,Wheat",
-     "calories": "243"
+     "calories": "240"
     },
     {
-     "name": "Fresh Apple",
+     "name": "Grilled Cheese Sandwich Meltdown Café",
+     "category": "Entree",
+     "description": "golden toasted bread with melted gooey cheese pressed and prepared in-house",
+     "allergens": "Milk,Wheat",
+     "calories": "444"
+    },
+    {
+     "name": "Apple Slices",
      "category": "Side",
      "description": "",
      "allergens": "",
-     "calories": "72"
+     "calories": "50"
+    },
+    {
+     "name": "Dried Cranberries",
+     "category": "Side",
+     "description": "",
+     "allergens": "",
+     "calories": "90"
     },
     {
      "name": "Carrot Dippers",
@@ -3324,18 +3296,11 @@
      "calories": "25"
     },
     {
-     "name": "Cowboy Caviar",
+     "name": "Fiesta Corn",
      "category": "Side",
-     "description": "black beans tossed with corn, pico, lime juice, cilantro and seasonings.",
-     "allergens": "",
-     "calories": "120"
-    },
-    {
-     "name": "Turkey & Cheese Sandwich",
-     "category": "Entree",
-     "description": "freshly made and thinly sliced turkey and cheese sandwich",
-     "allergens": "Milk,Soy,Wheat",
-     "calories": "275"
+     "description": "",
+     "allergens": "Milk",
+     "calories": "83"
     },
     {
      "name": "Fat Free Chocolate Milk",
@@ -3350,6 +3315,34 @@
      "description": "",
      "allergens": "Milk",
      "calories": "100"
+    },
+    {
+     "name": "Ranch Dressing",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Milk,Egg",
+     "calories": "70"
+    },
+    {
+     "name": "Ketchup",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "10"
+    },
+    {
+     "name": "Yellow Mustard Packet",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "",
+     "calories": "0"
+    },
+    {
+     "name": "Mayonaise",
+     "category": "Condiment",
+     "description": "",
+     "allergens": "Egg",
+     "calories": "60"
     }
    ]
   },
@@ -3400,7 +3393,7 @@
      "category": "Side",
      "description": "pinto beans sauteed with peppers, onion and garlic",
      "allergens": "",
-     "calories": "113"
+     "calories": "73"
     },
     {
      "name": "Fresh Orange",
@@ -3615,7 +3608,7 @@
      "category": "Entree",
      "description": "tender chicken sauteed with vegetables and lo mein noodles",
      "allergens": "Soy,Wheat",
-     "calories": "358"
+     "calories": "356"
     },
     {
      "name": "Chicken Fried Steak",
@@ -3928,7 +3921,7 @@
      "category": "Side",
      "description": "pinto beans sauteed with peppers, onion and garlic",
      "allergens": "",
-     "calories": "113"
+     "calories": "73"
     },
     {
      "name": "Fresh Orange",
@@ -4099,7 +4092,7 @@
      "category": "Entree",
      "description": "tender chicken sauteed with vegetables and lo mein noodles",
      "allergens": "Soy,Wheat",
-     "calories": "358"
+     "calories": "356"
     },
     {
      "name": "Chicken Fried Steak",

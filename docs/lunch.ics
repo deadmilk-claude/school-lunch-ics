@@ -240,14 +240,13 @@ UID:2026-12-02-keller-independence-k4@school-lunch-ics
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:Lunch: Whole Grain Waffles with Sausage / Scrambled Eggs / Crispy C
- hicken Sandwich
-DESCRIPTION:Entree:\n• Whole Grain Waffles with Sausage\n• Scrambled Eg
- gs\n• Crispy Chicken Sandwich\n• Turkey & Cheese Sandwich\n\nSide:\n
- • Crispy Potato Puffs\n• Steamed Broccoli\n• Raisins\n• Mixed Frui
- t Cup\n\nBeverage:\n• Fat Free Chocolate Milk\n• Unflavored 1% Low Fat
-  Milk
-X-CONTENT-HASH:493336d5
+SUMMARY:Lunch: Fluffy Whole Grain Waffles / Crispy Chicken Sandwich
+DESCRIPTION:Entree:\n• Fluffy Whole Grain Waffles\n• Crispy Chicken San
+ dwich\n• Turkey & Cheese Sandwich\n\nSide:\n• Sausage Patty\n• Scram
+ bled Eggs\n• Crispy Potato Puffs\n• Steamed Broccoli\n• Raisins\n•
+  Mixed Fruit Cup\n\nBeverage:\n• Fat Free Chocolate Milk\n• Unflavored
+  1% Low Fat Milk
+X-CONTENT-HASH:7b234ea5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -391,9 +390,10 @@ DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Lunch: Cheese Pizza / Pepperoni Pizza / Mac & Cheese Pizza
 DESCRIPTION:Entree:\n• Cheese Pizza\n• Pepperoni Pizza\n• Mac & Chees
- e Pizza\n\nSide:\n• Garden Salad\n• Sliced Apples\n• Sliced Peaches\
- n\nBeverage:\n• Fat Free Chocolate Milk\n• Unflavored 1% Low Fat Milk
-X-CONTENT-HASH:eac1a4be
+ e Pizza\n• Turkey & Cheese Sandwich\n\nSide:\n• Garden Salad\n• Slic
+ ed Apples\n• Sliced Peaches\n\nBeverage:\n• Fat Free Chocolate Milk\n
+ • Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:2e89e1eb
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -401,11 +401,12 @@ UID:2026-12-18-keller-independence-k4@school-lunch-ics
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Lunch: Chicken Corn Dog
-DESCRIPTION:Entree:\n• Chicken Corn Dog\n• Turkey & Cheese Sandwich\n\n
- Side:\n• Fresh Apple\n• Carrot Dippers\n• Cowboy Caviar\n\nBeverage:
- \n• Fat Free Chocolate Milk\n• Unflavored 1% Low Fat Milk
-X-CONTENT-HASH:44a7a768
+SUMMARY:Lunch: Chicken Corn Dog / Grilled Cheese Sandwich Meltdown Café
+DESCRIPTION:Entree:\n• Chicken Corn Dog\n• Grilled Cheese Sandwich Melt
+ down Café\n\nSide:\n• Apple Slices\n• Dried Cranberries\n• Carrot D
+ ippers\n• Fiesta Corn\n\nBeverage:\n• Fat Free Chocolate Milk\n• Unf
+ lavored 1% Low Fat Milk
+X-CONTENT-HASH:df978ece
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
