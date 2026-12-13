@@ -322,12 +322,13 @@ UID:2026-12-10-keller-independence-k4@school-lunch-ics
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Lunch: General Tso's Chicken Wrap / Soba Noodle Salad with Edamame
-DESCRIPTION:Entree:\n• General Tso's Chicken Wrap\n• Soba Noodle Salad 
- with Edamame\n• Turkey & Cheese Sandwich\n\nSide:\n• Stir Fry Vegetabl
- es\n• Garden Salad\n• Sliced Apples\n• Sliced Peaches\n\nBeverage:\n
- • Fat Free Chocolate Milk\n• Unflavored 1% Low Fat Milk
-X-CONTENT-HASH:c86e3904
+SUMMARY:Lunch: Incredibowls General Tso's Chicken / Soba Noodle Salad with 
+ Edamame
+DESCRIPTION:Entree:\n• Incredibowls General Tso's Chicken\n• Soba Noodl
+ e Salad with Edamame\n• Turkey & Cheese Sandwich\n\nSide:\n• Stir Fry 
+ Vegetables\n• Garden Salad\n• Sliced Apples\n• Sliced Peaches\n\nBev
+ erage:\n• Fat Free Chocolate Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:b75d1f35
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -403,10 +404,265 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Lunch: Chicken Corn Dog / Grilled Cheese Sandwich Meltdown Café
 DESCRIPTION:Entree:\n• Chicken Corn Dog\n• Grilled Cheese Sandwich Melt
- down Café\n\nSide:\n• Apple Slices\n• Dried Cranberries\n• Carrot D
- ippers\n• Fiesta Corn\n\nBeverage:\n• Fat Free Chocolate Milk\n• Unf
- lavored 1% Low Fat Milk
-X-CONTENT-HASH:df978ece
+ down Café\n\nSide:\n• Apple Slices\n• Raisins\n• Carrot Dippers\n\n
+ Beverage:\n• Fat Free Chocolate Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:94c767c3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Lunch: Chicken Nuggets / Crispy Chicken Sandwich / American Combo S
+ andwich / Fruity Peach & Granola Parfait
+DESCRIPTION:Entree:\n• Chicken Nuggets\n• Crispy Chicken Sandwich\n• 
+ American Combo Sandwich\n• Fruity Peach & Granola Parfait\n• Turkey & 
+ Cheese Sandwich\n\nSide:\n• Whole Wheat Dinner Roll\n• Pineapple Cup\n
+ • Raisins\n• Steamed Broccoli\n• Crispy Potato Puffs\n\nBeverage:\n
+ • Fat Free Chocolate Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:0a4aea0c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Lunch: Tater Tot Spot Loaded Breakfast / Whole Grain Waffles with S
+ ausage / Turkey Club Wrap / Fruity Parfait
+DESCRIPTION:Entree:\n• Tater Tot Spot Loaded Breakfast\n• Whole Grain W
+ affles with Sausage\n• Turkey Club Wrap\n• Fruity Parfait\n• Turkey 
+ & Cheese Sandwich\n\nSide:\n• Sliced Apples\n• Sliced Peaches\n• Cae
+ sar Salad\n• Oven Baked Fries\n\nBeverage:\n• Fat Free Chocolate Milk\
+ n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:4c876186
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Lunch: Meat Lovers Pizza / Cheese Pizza / Pepperoni Pizza / Italian
+  Combo Sandwich / Fruity Pineapple & Granola Parfait
+DESCRIPTION:Entree:\n• Meat Lovers Pizza\n• Cheese Pizza\n• Pepperoni
+  Pizza\n• Italian Combo Sandwich\n• Fruity Pineapple & Granola Parfait
+ \n• Turkey & Cheese Sandwich\n\nSide:\n• Fresh Banana\n• Diced Pear 
+ Cup\n• Celery Sticks\n• Crispy Potato Puffs\n\nBeverage:\n• Fat Free
+  Chocolate Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:3fe0cf59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Lunch: Crispy Chicken Drumstick / Grilled Cheese Sandwich Meltdown 
+ Café / Meat with Cheese Wrap / Fruity Peach & Granola Parfait
+DESCRIPTION:Entree:\n• Crispy Chicken Drumstick\n• Grilled Cheese Sandw
+ ich Meltdown Café\n• Meat with Cheese Wrap\n• Fruity Peach & Granola 
+ Parfait\n• Turkey & Cheese Sandwich\n\nSide:\n• Wheat Dinner Roll\n•
+  Tomato Soup\n• Fresh Apple\n• Sliced Peaches\n• Carrot Dippers\n•
+  Crispy Potato Puffs\n\nBeverage:\n• Fat Free Chocolate Milk\n• Unflav
+ ored 1% Low Fat Milk
+X-CONTENT-HASH:59f473eb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Lunch: Nachos Grande / Nachos with Cheese / Soft Tacos / BLT Sandwi
+ ch / Fruity Pineapple & Granola Parfait
+DESCRIPTION:Entree:\n• Nachos Grande\n• Nachos with Cheese\n• Soft Ta
+ cos\n• BLT Sandwich\n• Fruity Pineapple & Granola Parfait\n• Turkey 
+ & Cheese Sandwich\n\nSide:\n• Refried Beans\n• Fresh Pear\n• Mixed F
+ ruit\n• Oven Baked Fries\n\nBeverage:\n• Fat Free Chocolate Milk\n• 
+ Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:a91f7eef
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Lunch: Crispy Popcorn Chicken / Cheeseburger / Classic Beef Burger 
+ / Chicken Caesar Wrap / Fruity Peach & Granola Parfait
+DESCRIPTION:Entree:\n• Crispy Popcorn Chicken\n• Cheeseburger\n• Clas
+ sic Beef Burger\n• Chicken Caesar Wrap\n• Fruity Peach & Granola Parfa
+ it\n• Turkey & Cheese Sandwich\n\nSide:\n• Wheat Dinner Roll\n• Slic
+ ed Oranges\n• Raisins\n• Steamed Broccoli\n• Crispy Potato Puffs\n\n
+ Beverage:\n• Fat Free Chocolate Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:6c170633
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Lunch: Incredibowls Orange Ginger Chicken / Chicken Parmesan Over P
+ asta / American Combo Sandwich / Fruity Parfait
+DESCRIPTION:Entree:\n• Incredibowls Orange Ginger Chicken\n• Chicken Pa
+ rmesan Over Pasta\n• American Combo Sandwich\n• Fruity Parfait\n• Tu
+ rkey & Cheese Sandwich\n\nSide:\n• Sliced Apples\n• Sliced Peaches\n
+ • Caesar Salad\n• Oven Baked Fries\n\nBeverage:\n• Fat Free Chocolat
+ e Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:09b9d7a5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Lunch: Mac & Cheese Pizza / Cheese Pizza / Pepperoni Pizza / Italia
+ n Combo Sandwich / Fruity Pineapple & Granola Parfait
+DESCRIPTION:Entree:\n• Mac & Cheese Pizza\n• Cheese Pizza\n• Pepperon
+ i Pizza\n• Italian Combo Sandwich\n• Fruity Pineapple & Granola Parfai
+ t\n• Turkey & Cheese Sandwich\n\nSide:\n• Fresh Banana\n• Diced Pear
+  Cup\n• Celery Sticks\n• Crispy Potato Puffs\n\nBeverage:\n• Fat Fre
+ e Chocolate Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:43aa38be
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Lunch: Walking Taco / Nachos Grande / Nachos with Cheese / Turkey C
+ lub Wrap / Fruity Pineapple & Granola Parfait
+DESCRIPTION:Entree:\n• Walking Taco\n• Nachos Grande\n• Nachos with C
+ heese\n• Turkey Club Wrap\n• Fruity Pineapple & Granola Parfait\n• T
+ urkey & Cheese Sandwich\n\nSide:\n• Fresh Pear\n• Mixed Fruit\n• Ref
+ ried Beans\n• Oven Baked Fries\n\nBeverage:\n• Fat Free Chocolate Milk
+ \n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:ec178166
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Lunch: Chicken Bowl with Gravy / Homemade Mac & Cheese / BLT Sandwi
+ ch / Fruity Peach & Granola Parfait
+DESCRIPTION:Entree:\n• Chicken Bowl with Gravy\n• Homemade Mac & Cheese
+ \n• BLT Sandwich\n• Fruity Peach & Granola Parfait\n• Turkey & Chees
+ e Sandwich\n\nSide:\n• Wheat Dinner Roll\n• Sliced Oranges\n• Raisin
+ s\n• Steamed Broccoli\n• Crispy Potato Puffs\n\nBeverage:\n• Fat Fre
+ e Chocolate Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:456ea20d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Lunch: Sloppy Joe on a Bun / Crispy Chicken Sandwich / Meat with Ch
+ eese Wrap / Fruity Parfait
+DESCRIPTION:Entree:\n• Sloppy Joe on a Bun\n• Crispy Chicken Sandwich\n
+ • Meat with Cheese Wrap\n• Fruity Parfait\n• Turkey & Cheese Sandwic
+ h\n\nSide:\n• Sliced Apples\n• Sliced Peaches\n• Caesar Salad\n• O
+ ven Baked Fries\n\nBeverage:\n• Fat Free Chocolate Milk\n• Unflavored 
+ 1% Low Fat Milk
+X-CONTENT-HASH:b97fa74d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Lunch: Homemade Meatball Stromboli / Cheese Pizza / Pepperoni Pizza
+  / Italian Combo Sandwich / Fruity Pineapple & Granola Parfait
+DESCRIPTION:Entree:\n• Homemade Meatball Stromboli\n• Cheese Pizza\n•
+  Pepperoni Pizza\n• Italian Combo Sandwich\n• Fruity Pineapple & Grano
+ la Parfait\n• Turkey & Cheese Sandwich\n\nSide:\n• Fresh Banana\n• D
+ iced Pear Cup\n• Celery Sticks\n• Crispy Potato Puffs\n\nBeverage:\n
+ • Fat Free Chocolate Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:ab205ce0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Lunch: Chicken Fried Steak / Chicken Philly Cheesesteak / Chicken C
+ aesar Wrap / Fruity Peach & Granola Parfait
+DESCRIPTION:Entree:\n• Chicken Fried Steak\n• Chicken Philly Cheesestea
+ k\n• Chicken Caesar Wrap\n• Fruity Peach & Granola Parfait\n• Turkey
+  & Cheese Sandwich\n\nSide:\n• Homemade Mac & Cheese Side\n• Fresh App
+ le\n• Sliced Peaches\n• Carrot Dippers\n• Crispy Potato Puffs\n\nBev
+ erage:\n• Fat Free Chocolate Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:f8307d45
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Lunch: Chicken and Cheese Enchilada / Nachos Grande / Nachos with C
+ heese / American Combo Sandwich / Fruity Pineapple & Granola Parfait
+DESCRIPTION:Entree:\n• Chicken and Cheese Enchilada\n• Nachos Grande\n
+ • Nachos with Cheese\n• American Combo Sandwich\n• Fruity Pineapple 
+ & Granola Parfait\n• Turkey & Cheese Sandwich\n\nSide:\n• Fresh Pear\n
+ • Mixed Fruit\n• Refried Beans\n• Oven Baked Fries\n\nBeverage:\n•
+  Fat Free Chocolate Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:be330d5f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Lunch: Sweet & Sour Chicken Sauce & Toss / Cheeseburger / Classic B
+ eef Burger / Turkey Club Wrap / Fruity Peach & Granola Parfait
+DESCRIPTION:Entree:\n• Sweet & Sour Chicken Sauce & Toss\n• Cheeseburge
+ r\n• Classic Beef Burger\n• Turkey Club Wrap\n• Fruity Peach & Grano
+ la Parfait\n• Turkey & Cheese Sandwich\n\nSide:\n• Brown Rice\n• Sli
+ ced Oranges\n• Raisins\n• Steamed Broccoli\n• Crispy Potato Puffs\n\
+ nBeverage:\n• Fat Free Chocolate Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:2853275d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Lunch: Grilled Cheese Sandwich Meltdown Café / BBQ Chicken Quesadi
+ lla / BLT Sandwich / Fruity Parfait
+DESCRIPTION:Entree:\n• Grilled Cheese Sandwich Meltdown Café\n• BBQ Ch
+ icken Quesadilla\n• BLT Sandwich\n• Fruity Parfait\n• Turkey & Chees
+ e Sandwich\n\nSide:\n• Tomato Soup\n• Sliced Apples\n• Sliced Peache
+ s\n• Caesar Salad\n• Oven Baked Fries\n\nBeverage:\n• Fat Free Choco
+ late Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:9143dd3c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-keller-independence-k4@school-lunch-ics
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Lunch: Spinach Bianco Pizza / Cheese Pizza / Pepperoni Pizza / Ital
+ ian Combo Sandwich / Fruity Pineapple & Granola Parfait
+DESCRIPTION:Entree:\n• Spinach Bianco Pizza\n• Cheese Pizza\n• Pepper
+ oni Pizza\n• Italian Combo Sandwich\n• Fruity Pineapple & Granola Parf
+ ait\n• Turkey & Cheese Sandwich\n\nSide:\n• Fresh Banana\n• Diced Pe
+ ar Cup\n• Celery Sticks\n• Crispy Potato Puffs\n\nBeverage:\n• Fat F
+ ree Chocolate Milk\n• Unflavored 1% Low Fat Milk
+X-CONTENT-HASH:b06a8f70
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
